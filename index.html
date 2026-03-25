@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ProHire | Elite Freelancer Marketplace</title>
+    <!-- Font Awesome 6 (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Inter + Space Grotesk for modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Navbar with left logo + right login/signin -->
+<nav class="navbar">
+    <div class="container nav-wrapper">
+        <!-- left side logo -->
+        <div class="logo-area">
+            <div class="logo-icon">
+                <i class="fas fa-rocket"></i>
+            </div>
+            <div class="logo-text">Pro<span>Hire</span></div>
+        </div>
+        <!-- right side: Log in and Sign in (Sign up) -->
+        <div class="auth-buttons">
+            <button class="btn-outline" id="loginBtn">Log in</button>
+            <button class="btn-primary" id="signupBtn">Sign up</button>
+        </div>
+    </div>
+</nav>
+
+<!-- 8 slides main content -->
+<main>
+    <!-- SLIDE 1 - Hero -->
+     <section class="slide" id="slide1">
+    
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="freelancer.mp4" type="video/mp4">
+    </video>
+
+    <div class="container slide-content">
+    
+        <div class="container slide-content">
+            <div class="grid-2">
+                <div>
+                    <span class="badge"><i class="fas fa-globe"></i> Global freelance network</span>
+                    <h1>Hire top 1% <br>freelancers, instantly</h1>
+                    <p class="lead-text">Connect with elite designers, developers, and creatives. Secure payments, milestone protection, and zero risk.</p>
+                    <div class="stat-group">
+                        <div><div class="stat">10K+</div><div class="stat-label">Experts</div></div>
+                        <div><div class="stat">4.9★</div><div class="stat-label">Avg rating</div></div>
+                        <div><div class="stat">150+</div><div class="stat-label">Countries</div></div>
+                    </div>
+                    <button class="btn-primary" style="margin-top: 28px; padding: 12px 32px;">Start hiring →</button>
+                </div>
+                <div style= border-radius:48px; padding: 30px; text-align: center;>
+                    <i class="fas fa-laptop-code" style="font-size: 120px; color: white;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 2 - How it works -->
+    <section class="slide" id="slide2">
+        <div class="container slide-content grid-center">
+            <span class="badge">Simple workflow</span>
+            <h2>Hire in three steps</h2>
+            <div style="display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; margin-top: 48px;">
+                <div style="flex:1; min-width: 180px;"><i class="fas fa-file-alt" style="font-size: 42px; color:#2563eb;"></i><h3 style="margin:16px 0 8px;">1. Post project</h3><p>Describe your needs in minutes</p></div>
+                <div style="flex:1; min-width: 180px;"><i class="fas fa-handshake" style="font-size: 42px; color:#2563eb;"></i><h3 style="margin:16px 0 8px;">2. Choose expert</h3><p>Review proposals & portfolios</p></div>
+                <div style="flex:1; min-width: 180px;"><i class="fas fa-chart-line" style="font-size: 42px; color:#2563eb;"></i><h3 style="margin:16px 0 8px;">3. Collaborate & pay</h3><p>Milestones & safe escrow</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3 - Trending categories -->
+    <section class="slide" id="slide3">
+        <div class="container slide-content grid-center">
+            <span class="badge">Explore categories</span>
+            <h2>High-demand skills</h2>
+            <div class="freelancer-cards" style="margin-top: 40px;">
+                <div class="card"><i class="fas fa-code" style="font-size: 34px; color:#2563eb;"></i><h4>Web Dev</h4><p>React, Node, Python</p><div class="rating">★★★★★</div></div>
+                <div class="card"><i class="fas fa-paintbrush-fine" style="font-size: 34px; color:#2563eb;"></i><h4>UI/UX Design</h4><p>Figma, Adobe XD</p><div class="rating">★★★★☆</div></div>
+                <div class="card"><i class="fas fa-chart-simple" style="font-size: 34px; color:#2563eb;"></i><h4>Marketing</h4><p>SEO, Ads, Content</p><div class="rating">★★★★★</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4 - Featured freelancers (profiles) -->
+    <section class="slide" id="slide4">
+        <div class="container slide-content grid-center">
+            <span class="badge">Top rated</span>
+            <h2>Elite freelancers</h2>
+            <div class="freelancer-cards">
+                <div class="card"><div class="avatar"><i class="fas fa-user-astronaut"></i></div><h4>Neha Mourya</h4><p>Full-stack dev</p><div class="rating">★★★★★ 5.0</div><button class="btn-small">View profile</button></div>
+                <div class="card"><div class="avatar"><i class="fas fa-pen-fancy"></i></div><h4>Manish Mahajan</h4><p>Brand designer</p><div class="rating">★★★★★ 4.9</div><button class="btn-small">View profile</button></div>
+                <div class="card"><div class="avatar"><i class="fas fa-chart-line"></i></div><h4>Ishita Sharma</h4><p>Growth strategist</p><div class="rating">★★★★★ 4.8</div><button class="btn-small">View profile</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5 - Why ProHire -->
+    <section class="slide" id="slide5">
+        <div class="container slide-content grid-2">
+            <div><i class="fas fa-shield-alt" style="font-size: 64px; color:#2563eb; margin-bottom: 24px;"></i><h2>Trust & security first</h2><p>All payments are held in escrow, released only when you're satisfied. 24/7 support and dispute resolution.</p><ul style="margin-top: 20px; list-style: none;"><li>✓ Vetted talent pool</li><li>✓ Time & material protection</li><li>✓ Fast payouts</li></ul></div>
+            <div style="background:#eef3ff; border-radius: 44px; padding: 32px; text-align: center;"><i class="fas fa-hand-holding-heart" style="font-size: 90px; color:#1e40af;"></i><h3>+82% faster hiring</h3><p>compared to traditional agencies</p></div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6 - Testimonials -->
+    <section class="slide" id="slide6">
+        <div class="container slide-content grid-center">
+            <span class="badge">Success stories</span>
+            <h2>Trusted by 5,000+ companies</h2>
+            <div class="testimonial-grid">
+                <div class="testi-card"><i class="fas fa-quote-left"></i><p>"Found an amazing React developer in 48 hours. Delivered ahead of schedule!"</p><h4 style="margin-top: 20px;">— Pooja D, CTO</h4></div>
+                <div class="testi-card"><i class="fas fa-quote-left"></i><p>"ProHire makes scaling creative teams effortless. The quality is unmatched."</p><h4 style="margin-top: 20px;">— Adesh W, Founder</h4></div>
+                <div class="testi-card"><i class="fas fa-quote-left"></i><p>"UI designer exceeded expectations. Will definitely use again."</p><h4 style="margin-top: 20px;">— Shailesh M, Product lead</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 7 - Pricing or plans -->
+    <section class="slide" id="slide7">
+        <div class="container slide-content grid-center">
+            <span class="badge">Flexible plans</span>
+            <h2>Start hiring for free</h2>
+            <div style="display: flex; gap: 28px; flex-wrap: wrap; justify-content: center; margin-top: 32px;">
+                <div class="card" style="min-width: 240px;"><h3>Freelancer</h3><p class="stat">0% fee</p><p>For first project</p><button class="btn-small">Get started</button></div>
+                <div class="card" style="border: 2px solid #2563eb;"><h3>Pro Business</h3><p class="stat">$29/mo</p><p>Dedicated account manager</p><button class="btn-primary" style="margin-top: 16px;">Upgrade</button></div>
+                <div class="card"><h3>Enterprise</h3><p class="stat">Custom</p><p>Global payroll & API</p><button class="btn-small">Contact sales</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 8 - Call to Action -->
+    <section class="slide" id="slide8">
+        <div class="container slide-content">
+            <div class="cta-block">
+                <h2>Ready to scale your team?</h2>
+                <p style="font-size: 1.2rem; margin: 20px 0;">Join thousands of businesses hiring top freelancers.</p>
+                <button class="btn-white" id="ctaGetStarted">Get started today →</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 ProHire — The modern freelancer ecosystem. All rights reserved.</p>
+        <p style="margin-top: 8px;"><i class="fas fa-envelope"></i> hello@prohire.com &nbsp;|&nbsp; <i class="fas fa-globe"></i> prohire.com</p>
+    </div>
+</footer>
+
+<!-- Simple modal for login / signup simulation -->
+<div id="authModal" class="modal">
+    <div class="modal-card">
+        <i class="fas fa-user-circle" style="font-size: 48px; color:#2563eb;"></i>
+        <h3 id="modalTitle" style="margin: 16px 0;">Log in to ProHire</h3>
+        <input type="email" id="modalEmail" placeholder="Email address" value="demo@prohire.com">
+        <input type="password" id="modalPassword" placeholder="Password" value="password123">
+        <button id="modalConfirmBtn">Continue</button>
+        <button class="close-modal" id="closeModalBtn">Cancel</button>
+        <p style="margin-top: 16px; font-size: 0.8rem; color:#5b6e8c;">Demo credentials — click to simulate</p>
+    </div>
+</div>
+
+<script>
+    // modal handling for both Log in and Sign up
+    const modal = document.getElementById('authModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalConfirmBtn = document.getElementById('modalConfirmBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+
+    let currentMode = 'login'; // 'login' or 'signup'
+
+    function openModal(mode) {
+        currentMode = mode;
+        if (mode === 'login') {
+            modalTitle.innerText = 'Log in to ProHire';
+            modalConfirmBtn.innerText = 'Log in';
+        } else {
+            modalTitle.innerText = 'Create your account';
+            modalConfirmBtn.innerText = 'Sign up';
+        }
+        modal.style.display = 'flex';
+    }
+
+    document.getElementById('loginBtn').addEventListener('click', () => openModal('login'));
+    document.getElementById('signupBtn').addEventListener('click', () => openModal('signup'));
+    // cta button from slide8 also triggers signup?
+    document.getElementById('ctaGetStarted').addEventListener('click', () => openModal('signup'));
+
+    function closeModal() {
+        modal.style.display = 'none';
+    }
+
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+    });
+
+    modalConfirmBtn.addEventListener('click', () => {
+        const emailInput = document.getElementById('modalEmail').value.trim();
+        if (emailInput === "") {
+            alert("Please enter an email address.");
+            return;
+        }
+        if (currentMode === 'login') {
+            alert(`✨ Welcome back! You are now logged in as ${emailInput}. (Demo)`);
+        } else {
+            alert(`🎉 Account created successfully! Welcome ${emailInput}. Start hiring now. (Demo)`);
+        }
+        closeModal();
+        // optional: you can redirect or show welcome message
+    });
+
+    // any small interactions: profile buttons show alert (demo)
+    const viewButtons = document.querySelectorAll('.btn-small');
+    viewButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            if(btn.innerText.includes('View profile') || btn.innerText.includes('Get started') || btn.innerText.includes('Upgrade')) {
+                e.preventDefault();
+                alert("✨ ProHire Demo: This would take you to the freelancer's profile or plan page. Sign up to continue!");
+            }
+        });
+    });
+    // for start hiring button (slide1)
+    const startHireBtn = document.querySelector('#slide1 .btn-primary');
+    if(startHireBtn) startHireBtn.addEventListener('click', () => openModal('signup'));
+
+    // smooth scroll for any anchor? (optional, but just nice to have not needed)
+    console.log("8-slide professional freelancer website ready");
+</script>
+</body>
+</html>
